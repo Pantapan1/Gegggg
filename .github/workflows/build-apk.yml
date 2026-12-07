@@ -1,4 +1,4 @@
-name: Build Android C++ APK
+name: Build Android C++ Signed APK
 
 on:
   push:
@@ -24,11 +24,11 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build Debug C++ NDK APK
-        run: gradle assembleDebug --no-daemon
+      - name: Build Signed Release C++ NDK APK
+        run: gradle assembleRelease --no-daemon
 
-      - name: Upload APK artifact
+      - name: Upload Signed APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: LiveCanvasStudio-v7-Cpp-APK
-          path: build/outputs/apk/debug/*.apk
+          name: LiveCanvasStudio-v8-Cpp-Signed-APK
+          path: build/outputs/apk/release/*.apk
