@@ -30,6 +30,6 @@ jobs:
       - name: Upload Signed APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: LiveCanvasStudio-v9.0-Cpp-Signed-APK
+          name: LiveCanvasStudio-v9.1-Cpp-Signed-APK
           path: build/outputs/apk/**/*.apk
           if-no-files-found: error
