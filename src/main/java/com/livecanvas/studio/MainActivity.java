@@ -52,7 +52,9 @@ public class MainActivity extends Activity {
     private native String nativeGetAppSignature();
 
     private static final int FILE_CHOOSER_REQ = 1001;
+    private static final int CAMERA_PERMISSION_REQ = 1002;
     private static final int PERMISSION_REQ = 2002;
+    private PermissionRequest pendingWebPermissionRequest;
     private WebView webView;
     private ValueCallback<Uri[]> filePathCallback;
     private long lastBackPressTime = 0;
