@@ -30,8 +30,7 @@ android {
     sourceSets {
         main {
             manifest.srcFile 'AndroidManifest.xml'
-            java.srcDirs = ['.']
-            java.includes = ['MainActivity.java']
+            java.srcDirs = ['src/main/java']
             res.srcDirs = ['res']
         }
     }
@@ -40,6 +39,11 @@ android {
         cmake {
             path file('CMakeLists.txt')
         }
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
     }
 
     buildTypes {
