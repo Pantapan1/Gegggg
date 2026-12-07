@@ -36,7 +36,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * LiveCanvas Studio v7.0 — Android-оболочка поверх нативной C++17 NDK библиотеки (liblivecanvas.so).
+ * LiveCanvas Studio v8.0 — Android-оболочка поверх нативной C++17 NDK библиотеки (liblivecanvas.so).
  * Добавлено: запрос разрешений при старте, автосоздание и автосохранение в Documents/LiveCanvasStudio.
  */
 public class MainActivity extends Activity {
